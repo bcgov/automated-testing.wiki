@@ -1,4 +1,4 @@
-# Requirements for Test Tool
+# Requirements for a UI Test Automation Tool
 
 Within our context, the key requirements for a UI Test Automation Tool are:
 * Alignment with used technology, stacks and libraries
