@@ -87,7 +87,7 @@ The goal is to have value added automation, not to automate for the sake of auto
 | | Tool Extensions | <our tool> offers some extensions that are configured in order to have <our tool> connect with <defect management tool>. This way the tool can send information on failed test cases directly into <defect management tool>. We configure the tool to connect with <test management tool> and report test results into <test management tool.
 | | Repository Management | We could use the repository management functions in <our tool> and integrate this with GitHub.
 | | Documentation | We document the set up, the configuration, the extension configuration and general system requirements. The intent is to document to such a degree that this set up can be replicated in the future.
-**Execution** | |
+**Execute** | |
 | | Create new Test environment | For every test run we need to either create or refresh our test environment to be guaranteed of a fresh start.
 | | Deploy Test Suite | Identify the test suite we need to run in <our test tool>. This can either be done through the tool or by scripted invocation. The latter would happen in case of fully automated build and test. 
 | | Execute Test Scripts | Test scripts are executed by the test automation tool engine and the scripts point to one of our test environments.
