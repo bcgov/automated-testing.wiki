@@ -2,7 +2,6 @@
 
 * [Introduction](Introduction)
 * [UI Test Automation](UI-Test-Automation)
-* [BDD](BDD)
 * [Test Automation Strategy/Plan](Strategy)
 * [Tool Choice](Tool-Choice)
 * [Tool Implementation](Implementation)
@@ -11,3 +10,4 @@
 * [Browser Testing](Browser-Testing)
 * [Recipes](Recipes)
 * [CI](CI)
+* [BDD](BDD)
