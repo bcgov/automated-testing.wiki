@@ -4,7 +4,8 @@ Running tools without being able to review the result is a waste of time. Theref
 
 <product> offers the following possibilities:
 1. Console reporting during the test run (local/CI)
-2. Reporting in interactive test creation tool
-3. Reporting through the company's free (for Open Source projects) online reporting tool
-4. The company's dashboarding and reporting tool does allow integration with Jira, Slack, GitHub and others (for a price)
-4. Integrate Test results into Allure and TestLink (Open Source Test reporting and Test Management tools
+2. Reporting in GitHub
+3. Reporting in interactive test creation tool
+4. Reporting through the company's free (for Open Source projects) online reporting tool
+5. The company's dashboarding and reporting tool does allow integration with Jira, Slack, GitHub and others (for a price)
+6. Integrate Test results into Allure and TestLink (Open Source Test reporting and Test Management tools)
