@@ -4,15 +4,18 @@ We are looking for a tool to support UI end-to-end testing. This means that the 
 
 The products below are scored form 0-5, 5 being the most in line with the requirement.
 
-|UI E2E testing tool|	5	|4	|5	|4	|4	|2	|2|
-NodeJS based	5	5	5	0	4	5	5
-BDD Compatible	3 - not out of the box	2 - not out of the box	2 - not out of the box 	5	5	3	3
-Stability of tool	4	4	3 - New tool	2	5	5	5
-Selenium Based	5 - No	2 - Yes	5 - No	2 - Yes	 2- Yes	2 - Yes	2- Yes
-Completeness	5	2	2	4	3	3	3
-Browser Support	3	1	3	4	4	2	2
-BrowserStack Integration	Yes - 5	Yes -5	Yes -3	Yes -5	Yes - 4	Yes -3	Yes - 3
-Total	27	21	21	24	31	25	25
+| Requirement | Cypress | Nightwatch | Playwright | BDDStack |Cucumber | Jest | Mocha |
+| ----------- | ------: | ------: | ------: | ------: | ------: | ------: | ------: | 
+| UI E2E testing tool | 5 | 4 | 5 | 4 | 4 | 2 | 2|
+| NodeJS based | 5 | 5 | 5 | 0 | 4 | 5 | 5|
+| BDD Compatible | 3 - not out of the box | 2 - not out of the box | 2 - not out of the box  | 5 | 5 | 3 | 3|
+| Stability of tool | 4 | 4 | 3 - New tool | 2 | 5 | 5 | 5|
+| Selenium Based | 5 - No | 2 - Yes | 5 - No | 2 - Yes |  2- Yes | 2 - Yes | 2- Yes|
+| Completeness | 5 | 2 | 2 | 4 | 3 | 3 | 3|
+| Browser Support | 3 | 1 | 3 | 4 | 4 | 2 | 2|
+| BrowserStack Integration | Yes - 5 | Yes -5 | Yes -3 | Yes -5 | Yes - 4 | Yes -3 | Yes - 3|
+**| Total | 27 | 21 | 21 | 24 | 31 | 25 | 25 |**
+
 
 
 
