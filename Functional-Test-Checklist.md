@@ -15,7 +15,7 @@ Below are some initial checklists for different aspects of the system under test
 ### Functional Acceptance Criteria
 
 * Test [Happy Path](https://en.wikipedia.org/wiki/Happy_path) - Meets minimum requirement
-* Negative testing - Will not allow for invalid usage/input
+* [Negative testing](https://en.wikipedia.org/wiki/Negative_testing) - Will not allow for invalid usage/input
 * Test Boundaries of input - (max/min values and ranges)
 * Test data variants and outlier/rare data scenarios
 * Review alignment with other acceptance criteria for the story under test
