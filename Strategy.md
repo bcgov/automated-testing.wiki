@@ -1,5 +1,7 @@
 # Test Automation Strategy/Plan
 
+_The following is an example of a strategy/plan that addresses common decisions and choices that need to be made when thinking about test automation. Here we do address all automation activities even though the scope in this guidance is mostly focused on UI Test Automation._
+
 In agile projects, test automation is essential to build, integrate, test and deploy an application with production-like quality every day. Agile projects have limited time to conduct existing regression tests manually so they depend on accurate automated regression testing in order to maintain effective progress. Test automation is seen as a key enabler for Agile projects, especially when practices like continuous integration are used. It also enables the test team to test aspects of the application that could either be very cumbersome or not possible in a manual test.
 
 ## Definition
