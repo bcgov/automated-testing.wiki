@@ -7,14 +7,14 @@ Below are some initial checklists for different aspects of the system under test
 ### User Stories
 
 * Test if the story complete (All needed acceptance criteria, captures the essence of the activity)
-* Test if the story identifies the actors and the goal?
-* Test if it is clear what this story is part of?
-* Test if the system supports fulfilling this story?
-* Test if guidance provided by the system in alignment with the user story goal?
+* Test if the story identifies the actors and the goal
+* Test if it is clear what this story is part of
+* Test if the system supports fulfilling this story
+* Test if guidance provided by the system in alignment with the user story goal
 
 ### Functional Acceptance Criteria
 
-* Test Happy Path - Meets minimum requirement
+* Test [Happy Path](https://en.wikipedia.org/wiki/Happy_path) - Meets minimum requirement
 * Negative testing - Will not allow for invalid usage/input
 * Test Boundaries of input - (max/min values and ranges)
 * Test data variants and outlier/rare data scenarios
@@ -24,11 +24,11 @@ Below are some initial checklists for different aspects of the system under test
 
 ### Business Process
 
-* Test if the business process logical and supported by the system?
-* Test variations in process (exceptions, errors, incomplete information)?
-* Test how the business process as supported by the system aligns with the manual processes like printing, off-system look ups, approvals, escalation etc.?
-* Test if by tomorrow this system goes live, will the business process be able to be executed?
-* Test if the system supports the business process in a timely manner?
+* Test if the business process logical and supported by the system
+* Test variations in process (exceptions, errors, incomplete information)
+* Test how the business process as supported by the system aligns with the manual processes like printing, off-system look ups, approvals, escalation etc.
+* Test if by tomorrow this system goes live, will the business process be able to be executed
+* Test if the system supports the business process in a timely manner
 
 ### Security role validation
 
@@ -114,27 +114,27 @@ Below are some initial checklists for different aspects of the system under test
 ## Consolidated common list
 ### Basic functionality
 
-* Test all the mandatory fields should be validated.
-* Test the asterisk sign should display for all the mandatory fields.
-* Test the system should not display the error message for optional fields.
-* Test that leap years are validated correctly & do not cause errors/miscalculations.
-* Test the numeric fields should not accept the alpha characters and proper error message should display.
-* Test for negative numbers if allowed for numeric fields.
-* Test division by zero should be handled properly for calculations.
-* Test the max length of every field to ensure the data is not truncated.
-* Test the pop up message ("This field is limited to 500 characters") should display if the data reaches the maximum size of the field.
-* Test that a confirmation message should display for update and delete operations.
-* Test the amount values should display in currency format.
-* Test all input fields for special characters.
-* Test the timeout functionality.
-* Test the Sorting functionality.
+* Test all the mandatory fields should be validated
+* Test the asterisk sign should display for all the mandatory fields
+* Test the system should not display the error message for optional fields
+* Test that leap years are validated correctly & do not cause errors/miscalculations
+* Test the numeric fields should not accept the alpha characters and proper error message should display
+* Test for negative numbers if allowed for numeric fields
+* Test division by zero should be handled properly for calculations
+* Test the max length of every field to ensure the data is not truncated
+* Test the pop up message ("This field is limited to 500 characters") should display if the data reaches the maximum size of the field
+* Test that a confirmation message should display for update and delete operations
+* Test the amount values should display in currency format
+* Test all input fields for special characters
+* Test the timeout functionality
+* Test the Sorting functionality
 * Test the functionality of the buttons available
-* Test the Privacy Policy & FAQ is clearly defined and should be available for users.
-* Test if any functionality fails the user gets redirected to the custom error page.
-* Test all the uploaded documents are opened properly.
-* Test the user should be able to download the uploaded files.
-* Test the email functionality of the system.
-* Test the Java script is properly working in different browsers (IE, Firefox, Chrome, safari and Opera).
-* Test to see what happens if a user deletes cookies while in the site.
-* Test to see what happens if a user deletes cookies after visiting a site.
-* Test all the data inside combo/list box is arranged in chronological order.
+* Test the Privacy Policy & FAQ is clearly defined and should be available for users
+* Test if any functionality fails the user gets redirected to the custom error page
+* Test all the uploaded documents are opened properly
+* Test the user should be able to download the uploaded files
+* Test the email functionality of the system
+* Test the JavaScript is properly working in different browsers (IE, Firefox, Chrome, safari and Opera)
+* Test to see what happens if a user deletes cookies while in the site
+* Test to see what happens if a user deletes cookies after visiting a site
+* Test all the data inside combo/list box is arranged in intended order
