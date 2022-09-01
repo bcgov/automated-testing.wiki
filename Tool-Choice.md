@@ -1,7 +1,9 @@
 # How to select a tool?
 
 We are looking for a tool to support UI end-to-end testing. This means that the tool needs to act and react like a regular user.
+For this we published a survey for our community to understand what they are currently using and what their experiences are. (add reference to result)
 
+Recently, we did an quick evaluation of some of the tools out there in the field based on some key requirements.
 The products below are scored form 0-5, 5 being the most in line with the requirement.
 
 Requirement | Cypress | Nightwatch | Playwright | BDDStack |Cucumber | Jest | Mocha 
