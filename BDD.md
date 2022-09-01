@@ -20,4 +20,14 @@ The most common and adopted format for examples is Given-When-Then which is the 
 
 **'Then'** describes the expected outcome of that action
 
-This is also referred to as gherkin.
+This language is also referred to as Gherkin. [Gherkin](https://docs.behat.org/en/v2.5/guides/1.gherkin.html#:~:text=Gherkin%20is%20a%20Business%20Readable,project's%20documentation%20and%20automated%20tests.)is a [Business Readable, Domain Specific Language](http://martinfowler.com/bliki/BusinessReadableDSL.html) created especially for behavior descriptions. It gives you the ability to remove logic details from behavior tests.
+
+## What is the relevance to Test Automation?
+With BDD, you write human-readable stories that describe the behavior of your application. With the right test tools, there stories can be directly translated into tests which then give a one to one relationship between your story and the test result.
+
+## How do I implement BDD in my team?
+That's is a whole other challenge going beyond the scope of Test Automation, but it is safe to say that for an effective use of BDD in your team, you need alignment and discipline to reap the rewards.
+
+## BDD and my tool
+BDD is not supported in my tool, so I am stuck!
+Not necessarily so as many tools allow for extensions to be added that will allow for Gherkin test specification.
