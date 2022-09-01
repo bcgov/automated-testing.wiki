@@ -2,11 +2,11 @@
 
 In agile projects, test automation is essential to build, integrate, test and deploy an application with production-like quality every day. Agile projects have limited time to conduct existing regression tests manually so they depend on accurate automated regression testing in order to maintain effective progress. Test automation is seen as a key enabler for Agile projects, especially when practices like continuous integration are used. It also enables the test team to test aspects of the application that could either be very cumbersome or not possible in a manual test.
 
-**Definition**
+## Definition
 
 Automated software testing is a process in which software tools execute pre-scripted tests on a software application before it is released into production.
 
-**Objectives**
+## Objectives
 
 The objective of automated testing is to simplify as much of the testing effort as possible with a minimum set of scripts. Automated testing tools are capable of executing tests, reporting outcomes and comparing results with earlier test runs. Tests carried out with these tools can be run repeatedly, at any time of day.
 
@@ -17,7 +17,7 @@ Specifically test automation aims to:
 - Provide in depth testing in cases where a large amount of variants need to be tested
 - Enable performance testing
 
-Expected Benefits
+### Expected Benefits
 
 The following benefits are expected from test automation:
 
@@ -30,7 +30,7 @@ The following benefits are expected from test automation:
 - Free up the testers to focus on complex test situations and expand on the test design
 - Build up of a body of tests that will repeatedly runs over the lifetime of the application
 
-**Scope**
+## Scope
 
 The scope of test automation in an agile project is potentially wide:
 
@@ -44,7 +44,7 @@ Automated Functional Tests | The test automation specialist develops automated h
 Automated Functional Tests | The test automation specialist develops automated functional smoke tests based on the test design and test ideas developed by the test group. These tests are used on an ongoing basis during the sprints and the lifetime of the application. | Test Automation Specialist |
 | Performance Testing | Performance Test | The test automation specialist develops user simulation scripts that will be used for performance and load testing. | Test Automation Specialist
 
-**Approach**
+## Approach
 
 Test automation forms the core of the test exercise and is, as mentioned before, a key enabler for the agile project. That is why a large amount of test activity is geared towards feeding the test automation development.
 
@@ -62,7 +62,7 @@ Regression Test definition | Testers | Minimum need for the automated regression
 
 The goal is to have value added automation, not to automate for the sake of automation. We need to balance run time, complexity and value delivered.
 
-**Approach for Functional Test Automation**
+### Approach for Functional Test Automation
 
 **Phase** | **Activity** | **Description**
 --- | --- | ---
@@ -114,7 +114,7 @@ Test automation will create several Automated test Suites, they are:
 - Smoke Test Suite
 - Functional Test Suite, containing additional tests, in-depth tests and multiple variations tests
 
-**Test Design**
+## Test Design
 
 Test automation will leverage existing test design from the testers and others as mentioned above.
 
@@ -126,7 +126,7 @@ However, there are additions to the test design that automation can and will mak
 - **Low value tests** : Once an automated test is defined it can be run over and over for almost no effort and cost. That means that even low value tests (tests that a manual tester would skip) could be included in the test suite.
 - **Extended Checking** : An automated test can include system calls to different platforms (database, external systems) to check if the result observed is correct. A manual tester would spend significantly more time doing the same.
 
-**Test Execution**
+## Test Execution
 
 Test automation execution can and will also be manually triggered by:
 
@@ -139,18 +139,16 @@ Test automation execution can and will also be manually triggered by:
   - Run specialized automated tests that are not part of the Smoke test or regression test suite
   - Run any test suite or subset when the need is there
 
-![Shape1](RackMultipart20220901-1-7vgmoc_html_49ac0cb03196381.gif)
-
-**Data Requirements**
+## Data Requirements
 
 Test Automation needs data that:
 
 - Is uniquely designed/selected for the type of test automation. This means that we need sets for: Unit Testing, Regression Testing, Smoke Testing and any other test suites.
 - Is restorable so that the test automation can run with the same data in the same state over and over.
-- Many BioHubBC business functions are date dependent, to obtain repeatability of test execution we need to create our data from scratch to that we can control the order of activities.
+- Many business functions are date dependent, to obtain repeatability of test execution we need to create our data from scratch to that we can control the order of activities.
 - Will _only_ be used for its intended purpose. This means that we need separate data sets for development of test automation and test execution.
 
-**Infrastructure Requirements**
+## Infrastructure Requirements
 
 The following infrastructure needs to be present:
 
