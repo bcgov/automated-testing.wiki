@@ -34,19 +34,15 @@ The following benefits are expected from test automation:
 
 The scope of test automation in an agile project is potentially wide:
 
-| **Activity** | **Test Automation Activity** | **Description** | **Responsibility** |
-| --- | --- | --- | --- |
-| Unit Testing | Automated Unit Tests + Coverage | Developers create Unit test scripts that they initially will execute on their own workstation. These scripts are also executed as part on the continuous integration and build processes. These tests will also yield test coverage results and the test results for later consumption. | Developers, DevOps |
-| --- | --- | --- | --- |
-| Integration Testing | Automated Unit Tests | Developers create Unit test scripts that they initially will execute on their own workstation. These scripts will differ from the unit test scripts as these scripts will assume the integration of the unit under test with other units. These scripts are also executed as part on the continuous integration and build processes. | Developers, DevOps |
-|
- | Automated Tests | Developers create test scripts that they initially will execute on their own workstation. These scripts differ from the unit test scripts and the earlier mentioned integration test scripts as these scripts test the integration with external systems. These scripts are also executed as part on the continuous integration and build processes. | Developers, DevOps |
-| Functional Testing | Automated Functional Tests | The test automation specialist develops automated functional tests based on the test design and test ideas developed by the test group. The automated functional tests are used to create automated regression test suites that are repeatedly run during the sprints and the lifetime of the application. | Test Automation Specialist |
-|
- | Automated Functional Tests | The test automation specialist develops automated high volume/many variants functional tests based on the test design and test ideas developed by the test group. These tests are typically not candidates for the regression test suite as they are meant for intensive time consuming in depth tests | Test Automation Specialist |
-|
- | Automated Functional Tests | The test automation specialist develops automated functional smoke tests based on the test design and test ideas developed by the test group. These tests are used on an ongoing basis during the sprints and the lifetime of the application. | Test Automation Specialist |
-| Performance Testing | Performance Test | The test automation specialist develops user simulation scripts that will be used for performance and load testing. | Test Automation Specialist |
+**Activity** | **Test Automation Activity** | **Description** | **Responsibility** 
+--- | --- | --- | --- 
+Unit Testing | Automated Unit Tests + Coverage | Developers create Unit test scripts that they initially will execute on their own workstation. These scripts are also executed as part on the continuous integration and build processes. These tests will also yield test coverage results and the test results for later consumption. | Developers, DevOps 
+Integration Testing | Automated Unit Tests | Developers create Unit test scripts that they initially will execute on their own workstation. These scripts will differ from the unit test scripts as these scripts will assume the integration of the unit under test with other units. These scripts are also executed as part on the continuous integration and build processes. | Developers, DevOps
+Automated Tests | Developers create test scripts that they initially will execute on their own workstation. These scripts differ from the unit test scripts and the earlier mentioned integration test scripts as these scripts test the integration with external systems. These scripts are also executed as part on the continuous integration and build processes. | Developers, DevOps
+Functional Testing | Automated Functional Tests | The test automation specialist develops automated functional tests based on the test design and test ideas developed by the test group. The automated functional tests are used to create automated regression test suites that are repeatedly run during the sprints and the lifetime of the application. | Test Automation Specialist
+Automated Functional Tests | The test automation specialist develops automated high volume/many variants functional tests based on the test design and test ideas developed by the test group. These tests are typically not candidates for the regression test suite as they are meant for intensive time consuming in depth tests | Test Automation Specialist
+Automated Functional Tests | The test automation specialist develops automated functional smoke tests based on the test design and test ideas developed by the test group. These tests are used on an ongoing basis during the sprints and the lifetime of the application. | Test Automation Specialist |
+| Performance Testing | Performance Test | The test automation specialist develops user simulation scripts that will be used for performance and load testing. | Test Automation Specialist
 
 **Approach**
 
@@ -54,30 +50,24 @@ Test automation forms the core of the test exercise and is, as mentioned before,
 
 The following activities feed into test automation development:
 
-| **Activity** | **Participant** | **Delivers** |
-| --- | --- | --- |
-| Detailed Technical Design/Code | Developers | Automated Unit Tests |
-| --- | --- | --- |
-| Test Design - Based on Acceptance Criteria and others | Testers, Business Analysts | Key scope to be automated |
-| Exploratory Testing | Testers | Test Ideas for automation |
-| Test Design System and Non-functional requirements | Testers, Development Team, Business analysts | Key scope to be automated |
-| Variant Testing Needs | Testers | Additional scope to be automated |
-| Smoke Test Definition | Testers, Developers, DevOps | Key activity to be automated |
-| Regression Test definition | Testers | Minimum need for the automated regression test |
+**Activity** | **Participant** | **Delivers**
+--- | --- | --- |
+Detailed Technical Design/Code | Developers | Automated Unit Tests
+Test Design - Based on Acceptance Criteria and others | Testers, Business Analysts | Key scope to be automated
+Exploratory Testing | Testers | Test Ideas for automation
+Test Design System and Non-functional requirements | Testers, Development Team, Business analysts | Key scope to be automated
+Variant Testing Needs | Testers | Additional scope to be automated
+Smoke Test Definition | Testers, Developers, DevOps | Key activity to be automated
+Regression Test definition | Testers | Minimum need for the automated regression test
 
 The goal is to have value added automation, not to automate for the sake of automation. We need to balance run time, complexity and value delivered.
 
 **Approach for Functional Test Automation**
 
-| **Phase** | **Activity** | **Description** |
-| --- | --- | --- |
-| **Plan** |
- |
- |
-| --- | --- | --- |
-|
- | Review Application road map | Understand what is included in the sprint's scope and what items we definitely have to address. |
-|
+**Phase** | **Activity** | **Description**
+--- | --- | ---
+| **Plan** | | 
+Review Application road map | Understand what is included in the sprint's scope and what items we definitely have to address.
  | Review manual test cases (see above for other sources as well) | The testers start to create manual test cases and these will provide the test ideas for the test automation. |
 |
  | Verify Testability | Not all manual tests can be automated, tests that depend on human visual processing for instance are impossible to automate. An example of a category of tests that cannot be automated is usability testing. |
