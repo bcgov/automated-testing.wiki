@@ -15,7 +15,9 @@ BDD attempts to eliminate the cost of translation by reducing the size of feedba
 The most common and adopted format for examples is Given-When-Then which is the format you’ll see most used by the BDD community. It follows a very simple structural agreement.
 
 **'Given'**, describes the initial context for the example
+
 **'When'** describes the action that the actor in the system or stakeholder performs
+
 **'Then'** describes the expected outcome of that action
 
 This is also referred to as gherkin.
