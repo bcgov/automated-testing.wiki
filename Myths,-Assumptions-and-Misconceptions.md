@@ -10,7 +10,7 @@ Some more:
 * You don’t have to know how to program. 
 * Anyone (untrained/unskilled) can do automation. 
 * Open-source tools are "free." 
-* GUI level automation is a waste of time. 
+* UI level automation is a waste of time. 
 * Automation can be created quickly. 
 * Developers only need to focus on Unit Tests. 
 * Only hire a Software Design/Development Engineer in Test (SDET). 
