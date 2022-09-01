@@ -14,7 +14,7 @@ Selenium Based | 5 - No | 2 - Yes | 5 - No | 2 - Yes |  2- Yes | 2 - Yes | 2- Ye
 Completeness | 5 | 2 | 2 | 4 | 3 | 3 | 3
 Browser Support | 3 | 1 | 3 | 4 | 4 | 2 | 2
 BrowserStack Integration | Yes - 5 | Yes -5 | Yes -3 | Yes -5 | Yes - 4 | Yes -3 | Yes - 3
-**Total** | 27 | 21 | 21 | 24 | 31 | 25 | 25
+**Total** | **27** | **21**| **21** | **24** | **31** | **25** | **25**
 
 
 Even though Cucumber scored high, particularly if you look at the BDD support but Cypress is a more full-fledged an modern tool that does provide excellent support and productivity improvements over some of the other tools.
