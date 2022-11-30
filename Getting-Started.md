@@ -1,5 +1,3 @@
-# Getting Started
-
 Automated testing requires an understanding of:
 * Purpose and scope
 * Strategy
