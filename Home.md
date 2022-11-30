@@ -1,5 +1,6 @@
 # Welcome to the automated-testing wiki!
 
+* [Getting Started](Getting-Started)
 * [Introduction](Introduction)
 * [UI Test Automation](UI-Test-Automation)
 * [Test Automation Strategy/Plan](Strategy)
