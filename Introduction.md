@@ -13,7 +13,7 @@ Test Automation(TA) Development is a software development activity, requiring:
 * CI/CD Experience for integration into pipelines
 
 
-Adhering to the following principles:
+Testing Code that is produced does not to adhere to the following principles:
 * **Single Responsibility** – a module should only provide one specific piece of functionality. It has a particular purpose and doesn't try to be many things to many entities. Helps to aid in maintainability and modularity. 
 * **Separation of Concerns** – the system and its modules have defined boundaries of responsibility; there isn't an overlap of functionality. Helps to aid in maintainability and modularity. 
 * **Refactoring of Code** – go back and look at the existing code to see if it can be cleaned up and optimized. Helps to aid in maintainability and robustness of code. 
