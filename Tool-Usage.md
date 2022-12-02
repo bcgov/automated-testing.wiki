@@ -12,8 +12,6 @@ To speed up installation and initial configuration of Cypress, an install script
 * Install/configure the following libraries (and example code):
   * [cypress-keycloak](https://github.com/babangsund/cypress-keycloak) - To support login through our Keycloak facilities
   * [@faker-js/faker](https://fakerjs.dev/guide/) - Faker is a popular library that generates fake (but reasonable) data and is very useful in creating tests
-
-[Walkthrough video of the install](https://youtu.be/yCpVLDdND8s)
   * [cypress-file-upload](https://www.npmjs.com/package/cypress-file-upload) - Adds a custom [Cypress](https://cypress.io/) command that allows you to make an abstraction on how exactly you upload files through HTML controls and focus on testing user workflows.
   * [cypress-plugin-api](https://github.com/filiphric/cypress-plugin-api) - Cypress plugin for effective API testing. Imagine Postman, but in Cypress. 
   * typescript - To provide Cypress TypeScript support.
@@ -32,3 +30,4 @@ To install Cypress and plugins on your machine:
 * install.sh will finish
 * The testing directory in this repo represents the result of running the install with all the options. You should always use the install procedure and not copy this directory to ensure you always install the latest versions of Cypress and libraries.
 
+[Walkthrough video of the install](https://youtu.be/yCpVLDdND8s)
