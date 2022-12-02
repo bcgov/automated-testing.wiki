@@ -1,7 +1,9 @@
 # Automated Testing Guidance
 
 * [Getting Started](Getting-Started)
-* Installing the Tool
-* RTunning Test
-* Run in GitHub Actions
+* [Tool Usage/Install](Tool-Usage)
+* [Building Tests](Building-Tests)
+* [Executing Tests](Executing-Tests)
+* [Reporting](Reporting)
+* [Recipes](Recipes)
 * [Miscelleanous Guidance](Miscelleanous-Guidance)
