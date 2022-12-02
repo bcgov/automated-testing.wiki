@@ -1,4 +1,4 @@
-# Welcome to the automated-testing wiki!
+# Automated Testing Guidance
 
 * [Getting Started](Getting-Started)
 * Installing the Tool
