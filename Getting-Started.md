@@ -8,4 +8,15 @@ Automated testing requires an understanding of:
 * Reporting
 
 # Purpose and scope
-[Introduction](https://github.com/bcgov/automated-testing/wiki/Introduction)
+[Introduction](Introduction)
+
+# Strategy
+
+# Planning
+
+# Tools
+
+# Implementation
+
+# Execution
+# Reporting
