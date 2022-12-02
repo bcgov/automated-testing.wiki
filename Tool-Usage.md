@@ -18,9 +18,9 @@ To speed up installation and initial configuration of Cypress, an install script
 
 ## Using install.sh
 To install Cypress and plugins on your machine:
-* In your repo, create a root directory for your tests (_testing _is good)
-* Change directory to your _testing _directory
-* copy [install.sh](https://github.com/bcgov/automated-testing/blob/main/tool-guidance/install.sh) to your repo (_testing_)(make sure you make it executable chmod +x install.sh)
+* In your repo, create a root directory for your tests (_testing_ is good)
+* Change directory to your _testing_ directory
+* copy [install.sh](https://github.com/bcgov/automated-testing/blob/main/tool-guidance/install.sh) to your repo (make sure you make it executable chmod +x install.sh)
 * Run ./install.sh
 * Answer questions
 * It will generate a install file which you can run later or immediately.
