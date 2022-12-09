@@ -2,6 +2,8 @@
 
 Running tools without being able to review the result is a waste of time. Therefore we need reporting that will quickly show us the status of our test runs (local and during CI).
 
+For advanced reporting options with Cypress, please check [here](https://docs.cypress.io/guides/tooling/reporters). We will focus on the out-of-box capabilities.
+
 Cypress offers the following possibilities:
 1. Console reporting during the test run (local/CI)
 2. Reporting in GitHub after a run in GitHub Actions
