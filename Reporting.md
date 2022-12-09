@@ -77,3 +77,8 @@ Run locally and Cypress will report back to the console, this will give you not 
     ✖  1 of 23 failed (4%)                      01:55      125      124        1        -        -  
 ```
 ## Reporting in GitHub after a run in GitHub Actions
+If you run your Cypress Scripts in GitHub Actions, the results will be integrated in Github actions results.
+![GitHub View of Test Result](https://github.com/bcgov/automated-testing/raw/main/media/cypress-run-GA-2.png)
+
+When clicking on details, you can review the console output and review the feedback from the tool.
+![GitHub Console View](https://github.com/bcgov/automated-testing/raw/main/media/cypress-run-GA.png)
