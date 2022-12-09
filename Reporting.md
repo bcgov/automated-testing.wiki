@@ -4,7 +4,7 @@ Running tools without being able to review the result is a waste of time. Theref
 
 Cypress offers the following possibilities:
 1. Console reporting during the test run (local/CI)
-2. Reporting in GitHub after a run a GitHub Actions
+2. Reporting in GitHub after a run in GitHub Actions
 3. Reporting in interactive test creation tool, when running an individual test locally.
 4. Reporting through the company's free (for Open Source projects) online reporting tool
 5. The company's dashboarding and reporting tool does allow integration with Jira, Slack, GitHub and others (for a price)
@@ -76,3 +76,4 @@ Run locally and Cypress will report back to the console, this will give you not 
   └────────────────────────────────────────────────────────────────────────────────────────────────┘
     ✖  1 of 23 failed (4%)                      01:55      125      124        1        -        -  
 ```
+## Reporting in GitHub after a run in GitHub Actions
