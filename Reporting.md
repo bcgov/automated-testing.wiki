@@ -86,3 +86,5 @@ When clicking on details, you can review the console output and review the feedb
 ![GitHub Console View](https://github.com/bcgov/automated-testing/raw/main/media/gaconsole.png)
 
 ## Reporting in interactive test creation tool
+While running the test in the interactive tool, you'll get a command by command report.
+![Tool view](https://github.com/bcgov/automated-testing/raw/main/media/toolconsole.png)
