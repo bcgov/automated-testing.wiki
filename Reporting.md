@@ -81,4 +81,4 @@ If you run your Cypress Scripts in GitHub Actions, the results will be integrate
 ![GitHub View of Test Result](https://github.com/bcgov/automated-testing/raw/main/media/cypress-run-GA-2.png)
 
 When clicking on details, you can review the console output and review the feedback from the tool.
-![GitHub Console View](https://github.com/bcgov/automated-testing/raw/main/media/cypress-run-GA.png)
+![GitHub Console View](https://github.com/bcgov/automated-testing/raw/main/media/gaconsole.png)
