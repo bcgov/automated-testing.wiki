@@ -16,7 +16,7 @@ Specifically test automation aims to:
 
 - Automate  **all**  Unit and Integration tests, so that they can be run as part of the automated build process (CI)
 - Provide automated functional tests, that will be used to regression test the solution on a ongoing basis
-- Provide in depth testing in cases where a large amount of variants need to be tested
+- Provide in depth testing in cases where a large number of variants needs to be tested
 - Enable performance testing
 
 ### Expected Benefits
@@ -42,7 +42,7 @@ Unit Testing | Automated Unit Tests + Coverage | Developers create Unit test scr
 Integration Testing | Automated Unit Tests | Developers create Unit test scripts that they initially will execute on their own workstation. These scripts will differ from the unit test scripts as these scripts will assume the integration of the unit under test with other units. These scripts are also executed as part on the continuous integration and build processes. | Developers
 | | Automated Tests | Developers create test scripts that they initially will execute on their own workstation. These scripts differ from the unit test scripts and the earlier mentioned integration test scripts as these scripts test the integration with external systems. These scripts are also executed as part on the continuous integration and build processes. | Developers
 Functional Testing | Automated Functional Tests | The test automation specialist develops a**utomated functional tests based on the test design and test ideas** developed by the test group. The automated functional tests are used to create automated regression test suites that are repeatedly run during the sprints and the lifetime of the application. | Test Automation Specialist
-| |Automated Functional Tests | The test automation specialist develops **automated high volume/many variants functional tests** based on the test design and test ideas developed by the test group. These tests are typically not candidates for the regression test suite as they are meant for intensive time consuming in depth tests | Test Automation Specialist
+| |Automated Functional Tests | The test automation specialist develops **automated high volume/many variants functional tests** based on the test design and test ideas developed by the test group. These tests are typically not candidates for the regression test suite as they are meant for intensive time-consuming in depth tests | Test Automation Specialist
 | |Automated Functional Tests | The test automation specialist develops **automated functional smoke tests** based on the test design and test ideas developed by the test group. These tests are used on an ongoing basis during the sprints and the lifetime of the application. | Test Automation Specialist |
 | Performance Testing | Performance Test | The test automation specialist develops user simulation scripts that will be used for performance and load testing. | Test Automation Specialist
 
