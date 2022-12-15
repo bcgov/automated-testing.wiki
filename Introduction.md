@@ -1,7 +1,3 @@
-# Introduction
-
-On this page we are talking about automation of UI tests against web applications, most likely deployed as E2E or smoke tests (there are are other usages but for brevity's sake, we'll stick to the aforementioned).
-
 Test Automation(TA) Development is a software development activity, requiring:
 * Coding Skills
 * Standards, framework
