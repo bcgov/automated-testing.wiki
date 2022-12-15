@@ -1,3 +1,5 @@
+**Test Automation** is the use of [software](https://en.wikipedia.org/wiki/Software) separate from the software being tested to control the execution of tests and the comparison of actual outcomes with predicted outcomes. Test automation can automate some repetitive but necessary tasks in a formalized testing process already in place, or perform additional testing that would be difficult to do manually. Test automation is critical for [continuous delivery](https://en.wikipedia.org/wiki/Continuous_delivery) and [continuous testing](https://en.wikipedia.org/wiki/Continuous_testing).
+
 Test Automation(TA) Development is a software development activity, requiring:
 * Coding Skills
 * Standards, framework
