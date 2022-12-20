@@ -17,17 +17,16 @@ To speed up installation and initial configuration of Cypress, an install script
   * typescript - To provide Cypress TypeScript support.
 
 ## Using install.sh
-To install Cypress and plugins on your machine:
-* In your repo, create a root directory for your tests (_testing_ is good)
-* Change directory to your _testing_ directory
-* copy [install.sh](https://github.com/bcgov/automated-testing/blob/main/tool-guidance/install.sh) to your repo (make sure you make it executable `chmod +x install.sh`)
-* Run ./install.sh
+To install Cypress and tools on your machine:
+* copy install.sh (e.g. `curl -O https://raw.githubusercontent.com/bcgov/automated-testing/main/tool-guidance/install.sh`) to your machine (make sure you make it executable ```chmod +x install.sh```)
+* Create a root directory for your tests (testing is good)
+* Run ```./install.sh```
 * Answer questions
 * It will generate a install file which you can run later or immediately.
 * Half way through the install Cypress will open and you have to make a choice, please select E2E Testing
-* In the browser that opens, you can choose to copy in the examples or just an empty template
+* Then you can choose to copy in the examples or just an empty template
 * After that close Cypress browser and app
-* install.sh will finish
+* install.sh will finish - See the [Walkthrough video of the install](https://youtu.be/yCpVLDdND8s)
 * The testing directory in this repo represents the result of running the install with all the options. You should always use the install procedure and not copy this directory to ensure you always install the latest versions of Cypress and libraries.
 
 [Walkthrough video of the install](https://youtu.be/yCpVLDdND8s)
