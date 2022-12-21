@@ -1,5 +1,5 @@
 For this testing guidance we have chosen [Cypress](https://www.cypress.io/)
-> _[Cypress](https://www.browserstack.com/guide/cypress-framework-tutorial) is a modern front-end test automation framework rich with capabilities for quickly creating robust [test scenarios](https://www.browserstack.com/guide/how-to-create-test-scenarios)._
+> _[Cypress](https://www.browserstack.com/guide/cypress-framework-tutorial) is a modern front-end test automation framework rich with capabilities for quickly creating robust [test scenarios](https://www.browserstack.com/guide/how-to-create-test-scenarios). [Cypress framework](https://www.browserstack.com/guide/cypress-framework-tutorial) is a JavaScript-based [end-to-end testing framework](https://www.browserstack.com/guide/end-to-end-testing) built on top of Mocha – a feature-rich JavaScript test framework running on and in the browser, making asynchronous testing simple and convenient. It also uses a [BDD/TDD](https://www.browserstack.com/guide/tdd-vs-bdd-vs-atdd) assertion library and a browser to pair with any [JavaScript testing framework](https://www.browserstack.com/guide/top-javascript-testing-frameworks)._
 
 The choice for Cypress was informed by our [research](Tool-Choice) and by a community [Survey](https://github.com/bcgov/automated-testing/blob/main/survey/Test%20Automation%20Survey.pdf).
 
