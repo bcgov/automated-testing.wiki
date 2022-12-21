@@ -1,5 +1,5 @@
 For this testing guidance we have chosen [Cypress](https://www.cypress.io/)
-> _Cypress is a next generation front end testing tool built for the modern web. We address the key pain points developers and QA engineers face when testing modern applications._
+> _[Cypress](https://www.browserstack.com/guide/cypress-framework-tutorial) is a modern front-end test automation framework rich with capabilities for quickly creating robust [test scenarios](https://www.browserstack.com/guide/how-to-create-test-scenarios)._
 
 The choice for Cypress was informed by our [research](Tool-Choice) and by a community [Survey](https://github.com/bcgov/automated-testing/blob/main/survey/Test%20Automation%20Survey.pdf).
 
