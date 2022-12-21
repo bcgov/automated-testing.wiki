@@ -8,8 +8,7 @@ Automated testing requires an understanding of:
 * Reporting
 
 # Purpose and scope
-In this wiki we are talking about automation of UI tests against web applications, most likely deployed as E2E or smoke tests (there are are other usages but for brevity's sake, we'll stick to the aforementioned).
-[What is Test Automation?](Introduction)
+In this wiki we are talking about automation of UI tests against web applications, most likely deployed as [E2E (End-To-End)](What is End To End Testing?) or smoke tests (there are are other usages but that is not the focus for this guidance). [What is Test Automation?](Introduction)
 
 # Strategy
 In agile projects, test automation is essential to build, integrate, test and deploy an application with production-like quality every day. Agile projects have limited time to conduct existing regression tests manually so they depend on accurate automated regression testing in order to maintain effective progress. Test automation is seen as **a key enabler** for Agile projects, especially when practices like continuous integration are used. 
