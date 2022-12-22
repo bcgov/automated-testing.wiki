@@ -15,7 +15,7 @@ End-to-end testing (E2E testing) is a type of software testing that involves tes
 
 E2E testing is typically performed on an application after it has been integrated, to ensure that it works as intended with all its components and dependencies. It is a critical part of the software testing process, as it helps to ensure that the application is reliable and functions correctly in a real-world environment.
 
-E2E tests can be automated or manual. Automated E2E tests are typically created using a combination of testing frameworks and tools, such as Selenium or Cypress. These tests are run on a continuous integration server, allowing developers to quickly identify and fix issues as they arise. Manual E2E tests involve a human tester manually testing the application and its features to ensure they work as expected.
+E2E tests can be automated or manual. Automated E2E tests are typically created using a combination of testing frameworks and tools, such as Cypress. These tests are run on a continuous integration server, allowing developers to quickly identify and fix issues as they arise. Manual E2E tests involve a human tester manually testing the application and its features to ensure they work as expected.
 
 E2E testing is important because it helps to identify any issues that may not have been uncovered during unit or integration testing. It also helps to ensure that the application works as intended when used in a real-world environment, giving users confidence in the stability and reliability of the application.
 
