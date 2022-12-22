@@ -27,6 +27,15 @@ Included here is a [sample strategy](Strategy) that will help you pull your plan
 
 # Planning
 
+The steps below are required to initiate and complete any E2E test.
+1. Analyze requirements. Have a clear idea of how the app is supposed to work in every aspect
+1. Set up a test environment in alignment with all the requirements
+1. Analyze software and hardware requirements
+1. List down how every system needs to respond
+1. List down testing methods required to test these responses. Include clear descriptions of standards (language, tools, etc.) to be followed in each test.
+1. Design test cases
+1. Run tests, study and save results
+
 # Tools
 
 # Implementation
