@@ -10,6 +10,15 @@ Automated testing requires an understanding of:
 # Purpose and scope
 In this wiki we are talking about automation of UI tests against web applications, most likely deployed as [E2E (End-To-End)](https://www.browserstack.com/guide/end-to-end-testing) or smoke tests (there are are other usages but that is not the focus for this guidance). [What is Test Automation?](Introduction)
 
+## What is End-To-End Testing?
+End-to-end testing (E2E testing) is a type of software testing that involves testing a complete application environment in a situation that mimics real-world use. The purpose of E2E testing is to identify system dependencies and to ensure that the data integrity is maintained from start to finish.
+
+E2E testing is typically performed on an application after it has been integrated, to ensure that it works as intended with all its components and dependencies. It is a critical part of the software testing process, as it helps to ensure that the application is reliable and functions correctly in a real-world environment.
+
+E2E tests can be automated or manual. Automated E2E tests are typically created using a combination of testing frameworks and tools, such as Selenium or Cypress. These tests are run on a continuous integration server, allowing developers to quickly identify and fix issues as they arise. Manual E2E tests involve a human tester manually testing the application and its features to ensure they work as expected.
+
+E2E testing is important because it helps to identify any issues that may not have been uncovered during unit or integration testing. It also helps to ensure that the application works as intended when used in a real-world environment, giving users confidence in the stability and reliability of the application.
+
 # Strategy
 In agile projects, test automation is essential to build, integrate, test and deploy an application with production-like quality every day. Agile projects have limited time to conduct existing regression tests manually so they depend on accurate automated regression testing in order to maintain effective progress. Test automation is seen as **a key enabler** for Agile projects, especially when practices like continuous integration are used. 
 
