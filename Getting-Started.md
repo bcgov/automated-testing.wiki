@@ -34,7 +34,10 @@ The steps below are required to initiate and complete any E2E test.
 1. List down how every system needs to respond
 1. List down testing methods required to test these responses. Include clear descriptions of standards (language, tools, etc.) to be followed in each test.
 1. Design test cases
+1. Build automated test scripts
 1. Run tests, study and save results
+
+Rinse and Repeat
 
 # Tools
 
