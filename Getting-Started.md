@@ -53,3 +53,15 @@ The tool runs on any node supported platform and offers a full suite of function
 Examples are provided for running locally, through Docker and on GitHub Actions. With these example you could fairly easily implement running on OpenShift as well.
 
 # Reporting
+
+Cypress offers the following possibilities:
+1. Console reporting during the test run (local/CI)
+2. Reporting in GitHub after a run in GitHub Actions
+3. Reporting in the interactive test creation tool, when running an individual test locally.
+4. Reporting through the company's free (for Open Source projects) online reporting tool
+5. The company's dashboarding and reporting tool does allow integration with Jira, Slack, GitHub and others (for a price)
+6. Integrate Test results into [Allure](https://github.com/allure-framework) and [TestLink](https://github.com/TestLinkOpenSourceTRMS/testlink-code) (Open Source Test reporting and Test Management tools)
+
+For advanced reporting options with Cypress, please check [here](https://docs.cypress.io/guides/tooling/reporters). We will focus on the out-of-box capabilities.
+
+For details see [here](Reporting).
