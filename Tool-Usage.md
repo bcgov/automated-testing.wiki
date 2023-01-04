@@ -27,5 +27,5 @@ To install Cypress and tools on your machine:
 * Then you can choose to copy in the examples or just an empty template
 * After that close Cypress browser and app
 * install.sh will finish - See the [Walkthrough video of the install](https://youtu.be/yCpVLDdND8s)
-* The testing directory in this repo represents the result of running the install with all the options. You should always use the install procedure and not copy this directory to ensure you always install the latest versions of Cypress and libraries.
+* The `tool-guidance/testing` directory in this repo represents the result of running the install with all the options. You should always use the install procedure and not copy this directory to ensure you always install the latest versions of Cypress and libraries.
 
