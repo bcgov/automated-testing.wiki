@@ -92,4 +92,5 @@ The run result from GHA, will also be enhanced with the Cypress results:
 While running the test in the interactive tool, you'll get a command by command report.
 ![Tool view](https://github.com/bcgov/automated-testing/raw/main/media/toolconsole.png)
 
-## Reporting through the company's online reporting tool
+## Reporting through the company's online reporting tool (Dashboard)
+When you create an account with Cypress, you can try out their online reporting facility. To use this effectively, you have to create a project and obtain the project id and Record Keys. Once these are supplied during test execution, the reports from your run will be uploaded to the cloud.
