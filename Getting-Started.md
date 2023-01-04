@@ -8,7 +8,7 @@ Automated testing requires an understanding of:
 * Reporting
 
 # Purpose and scope
-In this wiki we are talking about automation of UI tests against web applications, most likely deployed as [E2E (End-To-End)](https://www.browserstack.com/guide/end-to-end-testing) or smoke tests (there are are other usages but that is not the focus for this guidance). [What is Test Automation?](Introduction)
+In this wiki we are talking about automation of UI tests against web applications, most likely deployed as [E2E (End-To-End)](https://www.browserstack.com/guide/end-to-end-testing) or smoke tests (there are other usages but that is not the focus for this guidance). [What is Test Automation?](Introduction)
 
 ## What is End-To-End Testing?
 End-to-end testing (E2E testing) is a type of software testing that involves testing a complete application environment in a situation that mimics real-world use. The purpose of E2E testing is to identify system dependencies and to ensure that the data integrity is maintained from start to finish.
