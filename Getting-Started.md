@@ -27,12 +27,12 @@ Included here is a [sample strategy](Strategy) that will help you pull your plan
 
 # Planning
 
-The steps below are required to initiate and complete any E2E test.
+The steps below are required (either explicitly or as part of your thinking process) to initiate and complete any E2E test.
 1. Analyze requirements. Have a clear idea of how the app is supposed to work in every aspect
 1. Set up a test environment in alignment with all the requirements
 1. Analyze software and hardware requirements
 1. List down how every system needs to respond
-1. List down testing methods required to test these responses. Include clear descriptions of standards (language, tools, etc.) to be followed in each test.
+1. List down testing methods required to test these responses. 
 1. Design test cases
 1. Build automated test scripts
 1. Run tests, study and save results
@@ -40,8 +40,13 @@ The steps below are required to initiate and complete any E2E test.
 Rinse and Repeat
 
 # Tools
+Within the context of this guidance we are talking about Automated E2E Testing. The tool most favoured in our community is [Cypress](https://cypress.io).
 
 # Implementation
+Set up and configuration of this tool is addressed [here](Tool-Usage).
+The tool runs on any node supported platform and offers a full suite of functionality needed to effectively build and run automated tests.
 
 # Execution
+Examples are provided for running locally, through Docker and on GitHub Actions. With these example you could fairly easily implement running on OpenShift as well.
+
 # Reporting
