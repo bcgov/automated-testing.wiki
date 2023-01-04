@@ -85,6 +85,9 @@ If you run your Cypress Scripts in GitHub Actions, the results will be integrate
 When clicking on details, you can review the console output and review the feedback from the tool.
 ![GitHub Console View](https://github.com/bcgov/automated-testing/raw/main/media/gaconsole.png)
 
+The run result from GHA, will also be enhanced with the Cypress results:
+![GitHub Actions Result View](https://github.com/bcgov/automated-testing/blob/main/media/gha-result.png)
+
 ## Reporting in interactive test creation tool
 While running the test in the interactive tool, you'll get a command by command report.
 ![Tool view](https://github.com/bcgov/automated-testing/raw/main/media/toolconsole.png)
