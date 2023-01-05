@@ -97,3 +97,8 @@ When you create an account with Cypress, you can try out their online reporting 
 
 Run Locally:
 `npx cypress run --record --key <key value>`
+
+
+Dashboard output:
+
+![Dashboard](https://github.com/bcgov/automated-testing/blob/main/media/cypressdash.png)
