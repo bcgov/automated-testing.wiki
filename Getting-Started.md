@@ -1,3 +1,5 @@
+> **TLDR:** Automated testing for UI tests against web applications, such as End-to-End (E2E) testing, requires an understanding of purpose, scope, strategy, planning, tools, implementation, execution, and reporting. E2E testing is important to ensure that the application works as intended in a real-world environment, and Cypress is a commonly used tool for automated E2E testing.
+
 Automated testing requires an understanding of:
 * Purpose and scope
 * Strategy

@@ -14,14 +14,11 @@ This guidance has been written with a specific scope in mind.
 * Regression Testing
 * Smoke Testing
 * UI Component Testing
+* API Testing (Simple API testing with Cypress)
 
 ## Not In scope
 * Unit Testing
-* API Testing
 * Performance Testing
 * BDD
 
-## Other potential scope items
-* Integration of test tool with reporting tools
-* Integration with 3rd party libraries
 
