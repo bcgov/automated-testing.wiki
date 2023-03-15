@@ -1,9 +1,19 @@
 # How to select a tool?
 
-We are looking for a tool to support UI end-to-end testing. This means that the tool needs to act and react like a regular user.
-For this we published a survey for our community to understand what they are currently using and what their experiences are. (add reference to result)
+We looked for a tool to support UI end-to-end testing. 
+And within our context, the key requirements for a UI Test Automation Tool are:
+* Alignment with used technology, stacks and libraries
+* Familiar scripting language
+* Great online support (company, community)
+* Capability to run locally, dockerized, CI (GitHub and OpenShift)
+* Mature framework that is maintained/updated/supported
+* Popular in the market (not an exotic niche product)
+* Extensible (KeyCloak, Reporting, Specialized libraries etc.)
+* Previous experience of teams
 
-Recently, we did an quick evaluation of some of the tools out there in the field based on some key requirements.
+For this we published a survey for our community to understand what they are currently using and what their experiences are. The results of the survey are summarized [here](https://github.com/bcgov/automated-testing/blob/293850168303b7e4a59c860a7ae27f9897585528/survey/Test%20Automation%20Survey.pdf).
+
+Before the survey, we did an quick evaluation of some of the tools out there in the field based on some key requirements.
 The products below are scored form 0-5, 5 being the most in line with the requirement.
 
 Requirement | Cypress | Nightwatch | Playwright | BDDStack |Cucumber | Jest | Mocha 
@@ -22,6 +32,10 @@ BrowserStack Integration | Yes - 5 | Yes -5 | Yes -3 | Yes -5 | Yes - 4 | Yes -3
 Even though Cucumber scored high, particularly if you look at the BDD support but Cypress is a more full-fledged an modern tool that does provide excellent support and productivity improvements over some of the other tools.
 
 Also the fact hat Cypress has been used by other parties in the sector and completely aligns with our tool and platforms choice while still providing the integration capabilities with tools like BrowserStack.
+
+# Result
+
+Both the community survey and our own evaluation showed [Cypress](https://cypress.io) as a popular and capable choice. Therefore the guidance in the wiki will be based on that.
 
 
 
